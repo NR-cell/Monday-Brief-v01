@@ -1,0 +1,16 @@
+# LMM Property Management Roll-Up Tracker
+
+_Last updated: 2026-06-29 (inaugural edition)._ Scope: non-asset-owning, third-party, fee-for-service managers of single-family and small multifamily rental properties that are consolidating independent or SMB property management companies. Excludes asset owners/owner-operators (Invitation Homes, AMH, Progress Residential, FirstKey, Main Street Renewal, Tricon) and HOA/community-association managers, conventional large multifamily, and student-housing managers (e.g. RealManage, Associa, FirstService Residential, Asset Living) — those are tracked separately as adjacent-sector context in the weekly brief, not in this board.
+
+| Company / Sponsor | Size ($ or units) | Geographic Footprint / Locations | Last Transaction & Date | Last Financing & Date |
+|---|---|---|---|---|
+| PURE Property Management + HomeRiver Group (merged) (Sponsor: independent/undisclosed; PGIM is growth-capital partner, not equity sponsor) | 40,000+ properties under management; 80+ offices | 200+ markets across 35+ states | Merger of PURE Property Management and HomeRiver Group — Jan 22, 2026 | $80M growth capital from PGIM — Jan 22, 2026 |
+| Evernest (Sponsor: independent/founder-led; growth investors LL Funds, GoGroup, Plexus Capital, Sixty3 VC) | ~20,000–23,000 units; $250M–$500M revenue | 50+ markets | Acquired Alpha Alternatives Property Management (Tampa) — Sept 2025 | $15M led by LL Funds — Jan 2025 |
+| ProperXPM (Sponsor: TriSpan, ~$982.5M AUM) | ~20,000 units across 6 operating companies (multifamily-weighted, not pure SFR) | 15 states | Acquired Novo Properties and Alexander Properties Group — Feb/Mar 2026 | Up to $100M committed by TriSpan at platform launch — 2024 |
+| Roofstock (Mynd) (Sponsor: independent/VC-backed — Khosla Ventures, Bain Capital Ventures, SVB Capital, Invesco Real Estate; no disclosed PE control sponsor) | Undisclosed unit count; 489 employees (2026) | National | Mynd merged into Roofstock — May 2024 | $30M round led by Invesco Real Estate — date undisclosed (pre-merger) |
+| Renters Warehouse / RENOSY (Sponsor: GA Technologies — strategic/corporate parent, not PE) | Undisclosed (franchise network) | National franchise network | Rebranded "RENOSY by Renters Warehouse" — Apr 2026 | Undisclosed since GA Technologies acquisition — 2024 |
+| Atlas Real Estate (Sponsor: independent/undisclosed) | Undisclosed | Colorado Front Range only (Denver, Fort Collins, Colorado Springs) | Farmhouse @ 5280 build-to-rent asset purchase — Feb 2026 (note: a real-estate asset buy, not a PM-company acquisition; no PM roll-up M&A confirmed) | Undisclosed |
+
+## Watchlist (adjacent sector, outside strict scope — monitor for spillover)
+- **Asset Living** (Sponsor: Roark Capital, selling) — reported $2B+ sale to New Mountain Capital, first reported June 4, 2026, unconfirmed as of June 29. Multifamily/student/affordable-weighted, not core SFR/small-MF, but the largest live PM-platform transaction in market — see weekly brief "Big Deal."
+- **RealManage** (Sponsor: American Securities) — HOA/community-association management (~3,500 HOAs), not SFR fee management. New CEO Jose Costa named June 15, 2026, succeeding Carl Liebert; watch for renewed roll-up activity.
